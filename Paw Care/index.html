@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paw Paradise | Premium Pet Sanctuary</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-slate-800">
+
+    <audio id="bgMusic" loop src="background-music.mp3"></audio>
+
+    <nav class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-lg shadow-sm z-50 border-b border-slate-100 h-20 flex items-center">
+        <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <div class="flex items-center gap-2 cursor-pointer" id="brand-logo">
+                <span class="text-3xl animate-bounce">🐾</span>
+                <span class="text-2xl font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent title-font">Paw Paradise</span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-1 bg-slate-100 p-1.5 rounded-full">
+                <button id="nav-home" class="nav-btn active-tab">Home</button>
+                <button id="nav-about" class="nav-btn">About</button>
+                <button id="nav-services" class="nav-btn">Services</button>
+                <button id="nav-adoption" class="nav-btn">Adoption</button>
+                <button id="nav-appointment" class="nav-btn">Book Now</button>
+                <button id="nav-testimonials" class="nav-btn">Reviews</button>
+                <button id="nav-team" class="nav-btn">Team</button>
+                <button id="nav-contact" class="nav-btn">Contact</button>
+            </div>
+
+            <button id="musicBtn" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-5 py-2.5 rounded-full text-sm font-bold flex items-center gap-2 hover:opacity-90 transition shadow-md">
+                <i class="fas fa-music"></i> Play Music
+            </button>
+        </div>
+    </nav>
+
+    <main class="pt-20 min-h-[calc(100vh-80px)]">
+
+        <section id="home" class="tab-content active-content relative min-h-[85vh] flex items-center overflow-hidden bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50">
+            <div id="sparkle-container" class="absolute inset-0 pointer-events-none"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center relative z-10 w-full py-12">
+                <div class="space-y-6">
+                    <span class="inline-block bg-purple-100 text-purple-700 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">Premium Pet Experience</span>
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-slate-950 leading-tight title-font">
+                        Where Every Pet Finds Their <span class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 bg-clip-text text-transparent">Paradise</span>
+                    </h1>
+                    <p class="text-base md:text-lg text-slate-600 leading-relaxed">
+                        Providing pristine medical tracking infrastructure, tailored grooming spaces, and sweet domestic adoptions. Let's frame your pet's happiness ecosystem today.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                        <button id="hero-adopt-btn" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-3.5 rounded-2xl font-bold shadow-lg shadow-purple-200 hover:scale-[1.02] transition-transform">Adopt a Pet 🐶</button>
+                        <button id="hero-book-btn" class="bg-white text-purple-600 border-2 border-purple-100 px-8 py-3.5 rounded-2xl font-bold hover:bg-purple-50/50 shadow-sm transition">Book Session</button>
+                    </div>
+                </div>
+                
+                <div class="relative h-[400px] flex justify-center items-center">
+                    <div class="absolute w-80 h-80 bg-gradient-to-tr from-indigo-200 to-pink-200 rounded-full blur-3xl opacity-40"></div>
+                    <img src="floating-dog.png" alt="Dog Placeholder" class="floating-pet absolute top-6 left-4 w-56 h-56 object-contain" onerror="this.src='https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500'">
+                    <img src="floating-cat.png" alt="Cat Placeholder" class="floating-pet absolute bottom-6 right-4 w-52 h-52 object-contain" style="animation-delay: 2.5s;" onerror="this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=500'">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="tab-content py-20 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center space-y-3">
+                    <h2 class="text-4xl font-bold text-slate-900 title-font">Paw Paradise Story</h2>
+                    <div class="h-1.5 w-16 bg-purple-600 mx-auto rounded-full"></div>
+                    <p class="text-slate-600 max-w-2xl mx-auto text-base pt-2">
+                        Engineered with love and tech precision, Paw Paradise scales luxury animal wellness parameters seamlessly.
+                    </p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 mt-16">
+                    <div class="bg-gradient-to-br from-indigo-50/50 to-purple-50/50 p-8 rounded-2xl border border-purple-100">
+                        <div class="text-3xl mb-3">🚀</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Our Mission</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">To offer standard veterinary procedures alongside comfortable adoption forms, guaranteeing zero street desertion metrics.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-purple-50/50 to-pink-50/50 p-8 rounded-2xl border border-pink-100">
+                        <div class="text-3xl mb-3">👁️</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Our Vision</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">To scale pristine animal wellness parameters until domestic pets thrive inside safe, integrated home structures.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="tab-content py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+                <h2 class="text-4xl font-bold text-slate-900 title-font">What We Do Best</h2>
+                <div class="h-1.5 w-16 bg-purple-600 mx-auto rounded-full"></div>
+                
+                <div class="grid grid-cols-2 lg:grid-cols-5 gap-6 mt-16">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:scale-105 transition-transform">
+                        <div class="text-4xl mb-3">🩺</div>
+                        <h3 class="font-bold text-slate-900 text-base">Veterinary Care</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:scale-105 transition-transform">
+                        <div class="text-4xl mb-3">✂️</div>
+                        <h3 class="font-bold text-slate-900 text-base">Grooming</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:scale-105 transition-transform">
+                        <div class="text-4xl mb-3">🏠</div>
+                        <h3 class="font-bold text-slate-900 text-base">Boarding</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:scale-105 transition-transform">
+                        <div class="text-4xl mb-3">🎾</div>
+                        <h3 class="font-bold text-slate-900 text-base">Training</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:scale-105 transition-transform">
+                        <div class="text-4xl mb-3">🍖</div>
+                        <h3 class="font-bold text-slate-900 text-base">Pet Nutrition</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="adoption" class="tab-content py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center space-y-3 mb-16">
+                    <h2 class="text-4xl font-bold text-slate-900 title-font">Find Your New Best Friend</h2>
+                    <div class="h-1.5 w-16 bg-purple-600 mx-auto rounded-full"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
+                        <img src="adopt-dog.jpg" alt="Dog" class="w-full h-64 object-cover" onerror="this.src='https://images.unsplash.com/photo-1534361960057-19889db9621e?w=600'">
+                        <div class="p-6 space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Adopt a Dog 🐶</h3>
+                            <p class="text-sm text-slate-600">Loyal, dynamic protective companions looking for warm backyard tracks.</p>
+                            <button class="adopt-redirect-btn text-indigo-600 font-bold text-sm block pt-2 hover:underline">Open Adoption Form &rarr;</button>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-100">
+                        <img src="adopt-cat.jpg" alt="Cat" class="w-full h-64 object-cover" onerror="this.src='https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=600'">
+                        <div class="p-6 space-y-2">
+                            <h3 class="text-xl font-bold text-slate-900">Adopt a Cat 🐱</h3>
+                            <p class="text-sm text-slate-600">Quiet, house-trained gentle souls perfect for cozy indoor environments.</p>
+                            <button class="adopt-redirect-btn text-indigo-600 font-bold text-sm block pt-2 hover:underline">Open Adoption Form &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="appointment" class="tab-content py-20 bg-gradient-to-tr from-indigo-50/50 to-purple-50/50">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 bg-white p-8 md:p-10 rounded-3xl shadow-xl shadow-slate-100 border border-slate-100">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-slate-900 title-font">Reserve Your Appointment</h2>
+                </div>
+                <form id="firestoreAppointmentForm" class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="form-label">Full Name</label>
+                            <input type="text" id="aptName" placeholder="Soha Abdullah" class="form-input" required>
+                        </div>
+                        <div>
+                            <label class="form-label">Email</label>
+                            <input type="email" id="aptEmail" placeholder="soha@example.com" class="form-input" required>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="form-label">Phone</label>
+                            <input type="tel" id="aptPhone" placeholder="03001234567" class="form-input" required>
+                        </div>
+                        <div>
+                            <label class="form-label">Pet Name</label>
+                            <input type="text" id="aptPetName" class="form-input" placeholder="e.g. Kitty">
+                        </div>
+                        <div>
+                            <label class="form-label">Pet Type</label>
+                            <select id="aptPetType" class="form-input">
+                                <option value="Dog">Dog 🐶</option>
+                                <option value="Cat">Cat 🐱</option>
+                                <option value="Other">Other 🐾</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="form-label">Target Date</label>
+                        <input type="date" id="aptDate" class="form-input" required>
+                    </div>
+                    <div>
+                        <label class="form-label">Special Guidelines</label>
+                        <textarea id="aptMessage" rows="3" class="form-input" placeholder="Any specific requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white p-4 rounded-xl font-bold hover:opacity-95 shadow-md">Submit Data Registry</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="testimonials" class="tab-content py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+                <h2 class="text-4xl font-bold text-slate-900 title-font">Happy Pet Owners Reviews</h2>
+                <div class="h-1.5 w-16 bg-purple-600 mx-auto rounded-full"></div>
+                
+                <div class="grid md:grid-cols-3 gap-6 mt-16 text-left">
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <div class="text-amber-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-sm text-slate-600 italic">"The automated booking matrix is clean. Milo's grooming session went amazing."</p>
+                        <h4 class="font-bold text-slate-900 text-xs mt-4">- Sarah K.</h4>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <div class="text-amber-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-sm text-slate-600 italic">"Clean data pipeline alignment. Adopted Oreo without any standard friction issues."</p>
+                        <h4 class="font-bold text-slate-900 text-xs mt-4">- Qareena Ahmed</h4>
+                    </div>
+                    <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <div class="text-amber-400 mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-sm text-slate-600 italic">"Extremely professional clinical doctors. Addressed all health metrics perfectly."</p>
+                        <h4 class="font-bold text-slate-900 text-xs mt-4">- Jessica L.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="tab-content py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+                <h2 class="text-4xl font-bold text-slate-900 title-font">Meet Our Visionary Founder</h2>
+                <div class="h-1.5 w-16 bg-purple-600 mx-auto rounded-full"></div>
+                <div class="mt-12 flex justify-center">
+                    <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-lg max-w-sm w-full group">
+                        
+                        <img src="founder-soha.jpeg" >
+                        
+                        <h3 class="text-2xl font-bold text-slate-900 mt-4">Soha Abdullah</h3>
+                        <p class="text-sm font-bold text-purple-600 uppercase tracking-wider mt-0.5">Founder & UI Designer</p>
+                        <p class="text-xs text-slate-500 mt-3 leading-relaxed">
+                            Blending clean web engineering structures with artistic UI layout modules to create healthy pet sanctuary networks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="tab-content py-20 bg-white">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-slate-900 title-font">Get In Touch</h2>
+                </div>
+                <form id="firestoreContactForm" class="space-y-4">
+                    <div>
+                        <label class="form-label">Full Name</label>
+                        <input type="text" id="contactName" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div>
+                        <label class="form-label">Email</label>
+                        <input type="email" id="contactEmail" class="form-input" placeholder="name@domain.com" required>
+                    </div>
+                    <div>
+                        <label class="form-label">Message</label>
+                        <textarea id="contactMessage" rows="4" class="form-input" placeholder="Your query text..." required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-slate-900 text-white p-4 rounded-xl font-bold hover:bg-slate-800 transition shadow-md">Send Secure Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+            <div class="space-y-3">
+                <h3 class="text-white font-bold text-lg title-font">🐾 Paw Paradise</h3>
+                <p class="text-xs leading-relaxed">Connecting wonderful pet sanctuaries directly with active loving hearts.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-3">Links</h4>
+                <div class="space-x-3 text-xs">
+                    <button id="footer-btn-home" class="hover:text-white">Home</button>
+                    <button id="footer-btn-about" class="hover:text-white">About</button>
+                    <button id="footer-btn-services" class="hover:text-white">Services</button>
+                    <button id="footer-btn-contact" class="hover:text-white">Contact</button>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase text-xs tracking-wider mb-3">Powered By</h4>
+                <p class="text-xs">&copy; 2026 Paw Paradise. Engineered by Soha Abdullah.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
